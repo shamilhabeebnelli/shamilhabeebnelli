@@ -33,3 +33,6 @@ Earlier Telegram bot projects under MWK Projects:
 <a href="https://www.denelli.in"><img src="assets/globe.svg" width="28" alt="Website"></a>&nbsp;
 <a href="https://instagram.com/shamil.nelli"><img src="assets/instagram.svg" width="28" alt="Instagram"></a>&nbsp;
 <a href="mailto:ceo@denelli.in"><img src="assets/mail.svg" width="28" alt="Email"></a>
+
+
+![Repo status](https://github-readme-stats-one-bice.vercel.app/api?username=shamilhabeebnelli&theme=blue-green&show_icons=true)
